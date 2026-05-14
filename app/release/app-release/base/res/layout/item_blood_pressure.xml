@@ -1,0 +1,37 @@
+
+¬
+;
+android*http://schemas.android.com/apk/res/android#LinearLayout"
+*http://schemas.android.com/apk/res/android
+background?attr/selectableItemBackground"(Ô„2+
+)«‡øattr/selectableItemBackground0"R
+*http://schemas.android.com/apk/res/androidpaddingVertical8dp"(¾Š„2:h"M
+*http://schemas.android.com/apk/res/android
+paddingTop8dp"(×„2:h"P
+*http://schemas.android.com/apk/res/androidpaddingBottom8dp"(Ù„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"(õ„2:0şÿÿÿÿÿÿÿÿ"R
+*http://schemas.android.com/apk/res/androidorientationvertical"(Ä„2:0*Ì
+ÃTextView"ˆ
+*http://schemas.android.com/apk/res/androidtextAppearance?attr/textAppearanceBody1"(´€„2&
+$«ˆøattr/textAppearanceBody10"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"(õ„2:0şÿÿÿÿÿÿÿÿ"g
+*http://schemas.android.com/apk/res/androidid@+id/textReading"(Ğ„2
+Ñƒ¤øid/textReading0'*Ô
+ËTextView"Œ
+*http://schemas.android.com/apk/res/androidtextAppearance?attr/textAppearanceCaption"(´€„2(
+&±ˆøattr/textAppearanceCaption0"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"(õ„2:0şÿÿÿÿÿÿÿÿ"k
+*http://schemas.android.com/apk/res/androidid@+id/textTimestamp"(Ğ„2
+×ƒ¤øid/textTimestamp0-*™
+TextView"M
+*http://schemas.android.com/apk/res/android
+visibilitygone"(Ü„2:0"Œ
+*http://schemas.android.com/apk/res/androidtextAppearance?attr/textAppearanceCaption"(´€„2(
+&±ˆøattr/textAppearanceCaption0"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"(õ„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidid@+id/textMeta"(Ğ„2
+Ğƒ¤øid/textMeta0&#

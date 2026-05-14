@@ -1,0 +1,14 @@
+
+Ü
+;
+android*http://schemas.android.com/apk/res/android9
+4
+app'http://schemas.android.com/apk/res-auto9menu*à
+×item"O
+'http://schemas.android.com/apk/res-autoshowAsActionifRoom"(¾‡ø2:8"w
+*http://schemas.android.com/apk/res/androidtitle@string/settings_title"(áƒ„2!
+ËÄøstring/settings_title0"“
+*http://schemas.android.com/apk/res/androidicon%@android:drawable/ic_menu_preferences"(‚€„2/
+-É€ $android:drawable/ic_menu_preferences0"o
+*http://schemas.android.com/apk/res/androidid@+id/action_settings"(Ğ„2
+Ã€¤øid/action_settings0%9
